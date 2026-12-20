@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #111111;
+    --color-gold: #C6A04A;
+    --color-ivory: #F8F6F0;
+    --color-surface: #FFFFFF;
+    --color-charcoal: #252525;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F8F6F0;
+    color: #252525;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-legal {
+  font-family: 'Cormorant Garamond', 'Noto Serif Devanagari', Georgia, serif;
+}
+
+.font-sans-legal {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+}
+
+/* Subtle gold hairline divider */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(198, 160, 74, 0.55), transparent);
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeUpSubtle {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpSubtle 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Print styling for legal articles / pages */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

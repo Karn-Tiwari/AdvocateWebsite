@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://advocatebheemsentiwari.vercel.app/sitemap.xml
